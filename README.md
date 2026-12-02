@@ -36,6 +36,14 @@ node src/2026/01/index.ts
 
 The input path is relative to the solution file, so the command can be run from the repository root.
 
+## Create a new solution
+
+Create a new directory with a template solution and test file:
+
+```sh
+YEAR="2025"; DAY="03"; mkdir -p src/$YEAR/$DAY && cp src/template/* src/$YEAR/$DAY
+```
+
 ## Tests and checks
 
 ```sh
