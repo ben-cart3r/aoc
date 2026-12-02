@@ -4,17 +4,13 @@ const sequence = 'roygbv'
 
 const calculateDistance = (instructions: Array<string>) => {
   let count = 0
-  let pos = 0
+  let cursor = 0
 
   for (const instruction of instructions) {
     for (let i = 0; i < sequence.length; i = i + 1) {
       count = count + 1
-      if (pos + 1 > sequence.length - 1) {
-        pos = 0
-      } else {
-        pos = pos + 1
-      }
-      if (sequence[pos] === instruction) {
+      cursor = cursor + 1 > sequence.length - 1 ? 0 : cursor + 1
+      if (sequence[cursor] === instruction) {
         break
       }
     }
