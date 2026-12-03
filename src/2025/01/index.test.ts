@@ -13,7 +13,7 @@ L99
 R14
 L82`
 
-describe('202X - Day X', () => {
+describe('2025 - Day 1', () => {
   describe('part1', () => {
     it('should solve for sample data', () => {
       const result = part1(data)
